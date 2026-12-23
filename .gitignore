@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+install/
+log/
+CMakeFiles/
+CMakeCache.txt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.bak
+.DS_Store
+
+*.onnx
+*.pt
+
+# Compiled binaries
+*.o
+*.so
+*.a

@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="helipad_building">
+    <static>true</static>
+
+    <link name="building_link">
+
+      <!-- Main building -->
+      <collision name="building_collision">
+        <pose>0 0 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>8 6 3.5</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <visual name="building_visual">
+        <pose>0 0 1.75 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>8 6 3.5</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.65 0.62 0.55 1</ambient>
+          <diffuse>0.72 0.70 0.64 1</diffuse>
+        </material>
+      </visual>
+
+      <!-- Roof -->
+      <collision name="roof_collision">
+        <pose>0 0 3.65 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>8.3 6.3 0.3</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <visual name="roof_visual">
+        <pose>0 0 3.65 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>8.3 6.3 0.3</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.3 0.3 0.3 1</ambient>
+          <diffuse>0.35 0.35 0.35 1</diffuse>
+        </material>
+      </visual>
+
+      <!-- Door -->
+      <visual name="door_visual">
+        <pose>0 -3.01 1.1 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.2 0.05 2.2</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.2 0.12 0.07 1</ambient>
+          <diffuse>0.25 0.15 0.08 1</diffuse>
+        </material>
+      </visual>
+
+      <!-- Front windows -->
+      <visual name="window_left">
+        <pose>-2 -3.02 2.3 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.4 0.04 0.9</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.3 0.45 1</ambient>
+          <diffuse>0.15 0.4 0.6 1</diffuse>
+        </material>
+      </visual>
+
+      <visual name="window_right">
+        <pose>2 -3.02 2.3 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.4 0.04 0.9</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.1 0.3 0.45 1</ambient>
+          <diffuse>0.15 0.4 0.6 1</diffuse>
+        </material>
+      </visual>
+
+    </link>
+  </model>
+</sdf>

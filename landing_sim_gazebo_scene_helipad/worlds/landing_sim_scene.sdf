@@ -1,0 +1,141 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="landing_sim_scene">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <light name="sun" type="directional">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 100 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.3 0.2 -1</direction>
+    </light>
+    <include>
+      <uri>model://landing_site</uri>
+      <name>landing_site</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+    <gui fullscreen="0">
+      <camera name="user_camera">
+        <pose>0 -38 48 0 0.82 1.5708</pose>
+      </camera>
+    </gui>
+    <!-- Collision-only footprint; the original texture remains the visible helipad. -->
+    <include>
+      <uri>model://helipad_collision</uri>
+      <name>helipad_collision</name>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+
+    <include>
+  <uri>model://collision_test</uri>
+  <name>collision_test_sphere</name>
+  <pose>-1.95 0.85 2 0 0 0</pose>
+  </include>
+ <include>
+  <uri>model://tree</uri>
+  <name>tree_test_1</name>
+  <pose>-30 15 0 0 0 0</pose>
+</include>
+
+<!-- Vegetation - north-west -->
+<include>
+  <uri>model://tree</uri>
+  <name>tree_nw</name>
+  <pose>-36.25 19.38 0 0 0 0</pose>
+</include>
+
+<!-- Vegetation - south-west -->
+<include>
+  <uri>model://tree</uri>
+  <name>tree_sw</name>
+  <pose>-35.00 -18.13 0 0 0 0</pose>
+</include>
+
+<!-- Vegetation - north-east -->
+<include>
+  <uri>model://tree</uri>
+  <name>tree_ne</name>
+  <pose>35.63 18.13 0 0 0 0</pose>
+</include>
+
+<!-- Vegetation - south-east -->
+<include>
+  <uri>model://tree</uri>
+  <name>tree_se</name>
+  <pose>36.25 -18.13 0 0 0 0</pose>
+</include>
+
+<!-- Additional vegetation -->
+
+<include>
+  <uri>model://tree</uri>
+  <name>tree_west_mid</name>
+  <pose>-38 0 0 0 0 0</pose>
+</include>
+
+<include>
+  <uri>model://tree</uri>
+  <name>tree_east_mid</name>
+  <pose>38 0 0 0 0 0</pose>
+</include>
+
+<include>
+  <uri>model://tree</uri>
+  <name>tree_north_mid</name>
+  <pose>0 19 0 0 0 0</pose>
+</include>
+
+<include>
+  <uri>model://tree</uri>
+  <name>tree_south_mid</name>
+  <pose>0 -19 0 0 0 0</pose>
+</include>
+
+<include>
+  <uri>model://tree</uri>
+  <name>tree_west_north</name>
+  <pose>-25 17 0 0 0 0</pose>
+</include>
+
+<include>
+  <uri>model://tree</uri>
+  <name>tree_west_south</name>
+  <pose>-25 -17 0 0 0 0</pose>
+</include>
+
+<include>
+  <uri>model://tree</uri>
+  <name>tree_east_north</name>
+  <pose>25 17 0 0 0 0</pose>
+</include>
+
+<include>
+  <uri>model://tree</uri>
+  <name>tree_east_south</name>
+  <pose>25 -17 0 0 0 0</pose>
+</include>
+
+<include>
+  <uri>model://helipad_building</uri>
+  <name>helipad_support_building</name>
+  <pose>-22 0 0 0 0 0</pose>
+</include>
+
+<include>
+  <uri>model://quadrotor</uri>
+  <name>landing_test_quadrotor</name>
+  <pose>0 0 15 0 0 0</pose>
+</include>
+<plugin
+  filename="gz-sim-sensors-system"
+  name="gz::sim::systems::Sensors">
+  <render_engine>ogre2</render_engine>
+</plugin>
+  </world>
+</sdf>
